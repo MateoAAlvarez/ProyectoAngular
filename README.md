@@ -1,10 +1,10 @@
 TP: Programación y Servicios Web - Angular
 Este proyecto fue desarrollado para la cátedra de Programación y Servicios Web de la Facultad de Ingeniería (UNJU). El objetivo principal es poner en práctica conceptos fundamentales del framework Angular, tales como routing, componentes, binding, directivas estructurales (ngIf, ngFor), pipes y servicios.
 👥 Integrantes:
+Mateo Alberto Alvarez 
 Orellana Cristian Maximiliano
 Noemí Ayelen Saravia
 Christian Guari 
-Mateo Alberto Alvarez 
 
 Descripción del Proyecto
 La aplicación está organizada mediante un sistema de Rutas (Routing) que permite acceder a los diferentes puntos solicitados a través de un menú de navegación principal. Se utilizó Bootstrap para garantizar un diseño responsivo y moderno en toda la interfaz.
